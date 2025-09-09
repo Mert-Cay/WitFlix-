@@ -42,4 +42,4 @@ Bu proje sadece HTML ve CSS öğrenme amacıyla yapılmıştır.
 Herhangi bir marka veya telif hakkı ile ilgisi yoktur.
 
 👨‍💻 Geliştirici
-Mert Çay
+ Mustafa Mert Çay
