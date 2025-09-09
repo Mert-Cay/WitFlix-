@@ -1,0 +1,260 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #000;
+  color: white !important;
+}
+
+header {
+  display: flex;
+  max-width: 900px;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+}
+
+header img {
+  height: 90px;
+}
+
+header nav {
+  display: flex;
+  gap: 15px;
+}
+
+header nav a {
+  text-decoration: none;
+  letter-spacing: 1px;
+  color: white;
+}
+
+header nav a:hover {
+  color: red;
+}
+
+header .user {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+header .user input {
+  padding: 5px;
+  background-color: #000;
+  border-style: solid;
+  border-width: 1px;
+  color: darkgray;
+}
+
+/*  header bitiş  */
+
+main {
+  margin: 25px auto;
+  max-width: 900px;
+  background: url('https://dafogfzzvzuowqbbtmwg.supabase.co/storage/v1/object/public/web-content/muvisafe/blog/blog04.webp');
+}
+
+main .content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 50px;
+  align-items: flex-start;
+}
+
+main .content h1 {
+  padding: 0 25px;
+}
+
+main .content .movie-info {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  padding: 0 25px;
+}
+
+main .content .movie-info .stars {
+  color: yellow;
+}
+
+main .content .movie-info .box {
+  border: 1px solid white;
+  padding: 4px;
+  border-radius: 3px;
+}
+
+main .content .parag {
+  width: 80%;
+  padding: 5px 25px;
+  font-weight: 16px;
+  line-height: 1.5em;
+}
+
+main .content ul {
+  list-style-type: none;
+  padding: 0 25px;
+}
+
+main .content ul span {
+  color: red;
+  padding-right: 10px;
+}
+
+main .content ul li {
+  margin: 5px;
+}
+
+main .content a {
+  background-color: red;
+  color: white;
+  text-decoration: none;
+  padding: 7px;
+  border-radius: 6px;
+  transition: 0.3s;
+  margin: 0 20px;
+}
+
+main .content a:hover {
+  background-color: #000;
+}
+
+/* MAİN BİTİŞŞ */
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+section .title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+section .title a {
+  text-decoration: none;
+  font-size: 0.8rem;
+  color: white;
+}
+
+section .title a:hover {
+  color: red;
+}
+
+section .items {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+section .item {
+  flex-grow: 1;
+  max-width: 300px;
+}
+
+section .item img {
+  width: 100%;
+  height: 175px;
+  border-radius: 1rem;
+}
+
+.items .item {
+  position: relative;
+}
+
+.item .item-info {
+  position: absolute;
+  bottom:0;
+}
+
+.recommend {
+  margin-top: 27px;
+}
+
+section .items .item .item-info {
+  display: flex;
+  align-items: center;
+  gap: 90px;
+}
+
+.item-info span {
+  font-size: 12px;
+}
+
+.item-info span:first-child {
+  border: 1px solid white;
+  border-radius: 3px;
+  color: white;
+  background-color: black;
+}
+
+.item-info a{
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  padding: 2px;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-size: 12px;
+}
+
+.item-info a:hover{
+  color:red;
+}
+
+/* SECTİON BİTİŞ */
+
+footer{
+  max-width: 1000px;
+  margin: 75px auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+footer .rules{
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  max-width: 70%;
+}
+
+footer nav{
+  display:flex;
+  gap:50px;
+}
+
+footer nav a{
+  text-decoration: none;
+  color:darkgray;
+  font-size: 1rem;
+}
+
+footer nav a:hover{
+  color:red;
+}
+
+footer .rules p{
+  line-height: 25px;
+  margin:20px auto;
+}
+
+
+footer .asset i{
+  margin:5px 5px;
+}
+
+footer .app i{
+  margin:5px;
+}
+
+
+
+
+
+
+
+
+
+
